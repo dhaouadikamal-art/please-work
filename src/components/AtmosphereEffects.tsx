@@ -653,7 +653,7 @@ export const AtmosphereControls = memo(function AtmosphereControls({
   return (
     <aside
       aria-label="Atmosphere controls"
-      className="pointer-events-none relative z-30 mt-3 flex justify-center md:fixed md:bottom-6 md:right-6 md:z-40 md:mt-0"
+      className="pointer-events-none relative z-30 mt-3 flex justify-center md:fixed md:inset-x-0 md:bottom-6 md:z-40 md:mt-0"
     >
       <div
         className={`pointer-events-auto inline-flex items-center gap-1 rounded-2xl border p-1.5 backdrop-blur-xl transition-colors duration-300 ${theme.shell}`}
